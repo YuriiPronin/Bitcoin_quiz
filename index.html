@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Landing Quiz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./reset.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header-block">
+        <img src="images/Logo.svg" alt="logo image" class="logo" />
+        <p class="header-title">
+          Bitcoin Canada: Smart Crypto Investing for Everyone
+        </p>
+        <div class="header-info-block">
+          <p class="header-info">
+            Bitcoin Canada helps regular Canadians start investing in crypto
+            with automated AI strategies.
+          </p>
+          <p class="header-info">
+            No need to trade or guess. The system handles everything for you. It
+            automatically distributes funds across top crypto assets using
+            real-time data.
+          </p>
+          <p class="header-info">
+            Take a quick quiz to see if you qualify for early access.
+          </p>
+        </div>
+
+        <button id="startQuizBtn" type="button" class="header-button">Start the Quiz</button>
+      </header>
+
+      <form id="lead-form" class="lead-form" novalidate>
+        <div class="steps-block is-hidden">
+          <section class="step" data-step="1">
+            <img src="images/Logo.svg" alt="logo image" class="step-logo" />
+            <p class="step-title">
+              Did you know over 1 million people made over $100,000 from crypto
+              in 2024 alone?
+            </p>
+            <div class="step-desctop-flex">
+              <img
+                src="images/step-1_img.png"
+                alt="step one image"
+                loading="lazy"
+                class="step-img"
+              />
+
+              <div class="step-questions-block">
+                <label class="option">
+                  <input type="radio" name="answer_1" value="1" />
+                  <span class="custom-radio"></span>
+                  <span class="text">I had no idea — that's wild</span>
+                </label>
+
+                <label class="option">
+                  <input type="radio" name="answer_1" value="2" />
+                  <span class="custom-radio"></span>
+                  <span class="text">Yeah, and I wish I was one of them</span>
+                </label>
+
+                <label class="option">
+                  <input type="radio" name="answer_1" value="3" />
+                  <span class="custom-radio"></span>
+                  <span class="text">I've seen the headlines — looks real</span>
+                </label>
+
+                <label class="option">
+                  <input type="radio" name="answer_1" value="4" />
+                  <span class="custom-radio"></span>
+                  <span class="text"
+                    >I've been thinking about getting in myself</span
+                  >
+                </label>
+              </div>
+            </div>
+
+            <img
+              src="images/step-1_dots.svg"
+              alt="progress dots"
+              class="step-dots"
+            />
+          </section>
+
+          <section class="step" data-step="2">
+            <img src="images/Logo.svg" alt="logo image" class="step-logo" />
+            <p class="step-title">
+              How much do you think is enough to start building real profit in
+              crypto?
+            </p>
+
+            <div class="step-desctop-flex">
+              <img
+                src="images/step-2_img.png"
+                alt="step one image"
+                loading="lazy"
+                class="step-img"
+              />
+
+              <div class="step-questions-block">
+                <label class="option">
+                  <input type="radio" name="answer_2" value="1" />
+                  <span class="custom-radio"></span>
+                  <span class="text">Just $250</span>
+                </label>
+
+                <label class="option">
+                  <input type="radio" name="answer_2" value="2" />
+                  <span class="custom-radio"></span>
+                  <span class="text">$1,000 or more</span>
+                </label>
+
+                <label class="option">
+                  <input type="radio" name="answer_2" value="3" />
+                  <span class="custom-radio"></span>
+                  <span class="text">At least $5,000</span>
+                </label>
+
+                <label class="option">
+                  <input type="radio" name="answer_2" value="4" />
+                  <span class="custom-radio"></span>
+                  <span class="text">$10,000 and up</span>
+                </label>
+              </div>
+            </div>
+
+            <img
+              src="images/step-2_dots.svg"
+              alt="progress dots"
+              class="step-dots"
+            />
+          </section>
+
+          <section class="step" data-step="3">
+            <img src="images/Logo.svg" alt="logo image" class="step-logo" />
+            <p class="step-title">
+              How much of your day can you realistically give to managing
+              investments?
+            </p>
+
+            <div class="step-desctop-flex">
+              <img
+                src="images/step-3_img.png"
+                alt="step one image"
+                loading="lazy"
+                class="step-img"
+              />
+
+              <div class="step-questions-block">
+                <label class="option">
+                  <input type="radio" name="answer_3" value="1" />
+                  <span class="custom-radio"></span>
+                  <span class="text">Honestly, zero</span>
+                </label>
+
+                <label class="option">
+                  <input type="radio" name="answer_3" value="2" />
+                  <span class="custom-radio"></span>
+                  <span class="text">Maybe 10-15 minutes a week</span>
+                </label>
+
+                <label class="option">
+                  <input type="radio" name="answer_3" value="3" />
+                  <span class="custom-radio"></span>
+                  <span class="text">A little bit here and there</span>
+                </label>
+
+                <label class="option">
+                  <input type="radio" name="answer_3" value="4" />
+                  <span class="custom-radio"></span>
+                  <span class="text"
+                    >I'd rather let something smarter handle it</span
+                  >
+                </label>
+              </div>
+            </div>
+
+            <img
+              src="images/step-3_dots.svg"
+              alt="progress dots"
+              class="step-dots"
+            />
+          </section>
+
+          <section class="step" data-step="4">
+            <img src="images/Logo.svg" alt="logo image" class="step-logo" />
+            <p class="step-title">
+              Imagine you had a little extra income each month. What would it go
+              to?
+            </p>
+
+            <div class="step-desctop-flex">
+              <img
+                src="images/step-4_img.png"
+                alt="step one image"
+                loading="lazy"
+                class="step-img"
+              />
+
+              <div class="step-questions-block">
+                <label class="option">
+                  <input type="radio" name="answer_4" value="1" />
+                  <span class="custom-radio"></span>
+                  <span class="text">Pay off credit cards</span>
+                </label>
+
+                <label class="option">
+                  <input type="radio" name="answer_4" value="2" />
+                  <span class="custom-radio"></span>
+                  <span class="text">Help my family</span>
+                </label>
+
+                <label class="option">
+                  <input type="radio" name="answer_4" value="3" />
+                  <span class="custom-radio"></span>
+                  <span class="text">Travel a bit more</span>
+                </label>
+
+                <label class="option">
+                  <input type="radio" name="answer_4" value="4" />
+                  <span class="custom-radio"></span>
+                  <span class="text">Build up savings for later</span>
+                </label>
+              </div>
+            </div>
+
+            <img
+              src="images/step-4_dots.svg"
+              alt="progress dots"
+              class="step-dots"
+            />
+          </section>
+
+          <section class="step" data-step="5">
+            <img src="images/Logo.svg" alt="logo image" class="step-logo" />
+            <p class="step-title">
+              Would you be open to starting with a small investment if the setup
+              was easy and support was there?
+            </p>
+
+            <div class="step-desctop-flex">
+              <img
+                src="images/step-5_img.png"
+                alt="step one image"
+                loading="lazy"
+                class="step-img"
+              />
+
+              <div class="step-questions-block">
+                <label class="option">
+                  <input type="radio" name="answer_5" value="1" />
+                  <span class="custom-radio"></span>
+                  <span class="text">Yes, that sounds like a smart start</span>
+                </label>
+
+                <label class="option">
+                  <input type="radio" name="answer_5" value="2" />
+                  <span class="custom-radio"></span>
+                  <span class="text">I'd be interested in trying it</span>
+                </label>
+
+                <label class="option">
+                  <input type="radio" name="answer_5" value="3" />
+                  <span class="custom-radio"></span>
+                  <span class="text"
+                    >I've been meaning to do something like this</span
+                  >
+                </label>
+
+                <label class="option">
+                  <input type="radio" name="answer_5" value="4" />
+                  <span class="custom-radio"></span>
+                  <span class="text"
+                    >I'd like to give it a shot and see how it goes</span
+                  >
+                </label>
+              </div>
+            </div>
+
+            <img
+              src="images/step-5_dots.svg"
+              alt="progress dots"
+              class="step-dots"
+            />
+          </section>
+        </div>
+
+        <div class="user-info-block">
+          <div class="user-info-block__info">
+            <img
+              src="images/Logo.svg"
+              alt="logo image"
+              class="user-info-logo"
+            />
+
+            <p class="user-info-text">
+              Looks like you're an excellent fit for this new opportunity!
+            </p>
+
+            <p class="user-info-text">
+              We're now opening access to Bitcoin Canada, where smart tech helps
+              you invest with ease, even if it's your very first time.
+            </p>
+
+            <p class="user-info-text">
+              Just leave your details, and our team will give you a quick call
+              to walk you through everything.
+            </p>
+          </div>
+
+          <div class="user-info-block__form">
+            <div class="user-info-inputs-block">
+              <input
+                type="text"
+                class="input"
+                name="name"
+                placeholder="First Name"
+              />
+              <input
+                type="text"
+                class="input"
+                name="second_name"
+                placeholder="Last Name"
+              />
+              <input
+                type="text"
+                class="input"
+                name="phone"
+                placeholder="Phone"
+              />
+              <input
+                type="email"
+                class="input"
+                name="email"
+                placeholder="Email"
+              />
+            </div>
+            <button type="submit" class="submit-btn">
+              Get My Free Account
+            </button>
+          </div>
+        </div>
+      </form>
+    </main>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
